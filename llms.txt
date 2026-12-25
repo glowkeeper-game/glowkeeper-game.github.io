@@ -1,17 +1,29 @@
 # Glowkeeper
 
-> Glowkeeper is a free, offline roguelike survivor game (bullet heaven / horde survival) for Android, in pixel art. The player moves with one thumb, their keeper attacks automatically, and they pick a new power every level to survive a night of monster hordes until dawn.
+> Glowkeeper is an offline roguelike survivor game in pixel art. Move with one thumb while your keeper attacks on their own, level up, pick new powers and survive endless monster hordes until dawn.
 
 - Platform: Android (Google Play: https://play.google.com/store/apps/details?id=com.glowkeeper.game)
-- Genre: roguelike, roguelite, survivor, bullet heaven, action
-- Price: free to play; optional in-app purchases; ads only when the player chooses a rewarded ad
-- Offline: yes, every mode plays without internet; no account needed
-- Run length: Full Night 30 minutes, Quick Night 10 minutes, plus Endless and a daily run
+- Genre: roguelike, roguelite, survivor, bullet heaven, horde survival, action, pixel art
 - Content: 10 keepers (2 secret), 13 weapons, 18 charms, 8 fusions, 5 lands (Hollow Woods, Sunken Marsh, Cinder Wastes, Rimefall, Blood Keep)
+- Modes: Full Night (30 minutes), Quick Night (10 minutes), Endless, daily run, curses
 - Languages: English, Spanish, Portuguese (Brazil), Indonesian, German, French, Russian, Turkish
 - Contact: support+glowkeeper@kernami.com
 
+## Questions
+- Is Glowkeeper an offline game? Yes. Every mode plays without internet.
+- How long is a run? A Full Night lasts 30 minutes. A Quick Night lasts 10.
+- Is it free? Yes, it is free to play. In-app purchases are optional, and ads are only shown when you choose to watch one for a reward.
+- What kind of game is it? A roguelike (roguelite) survivor game, also called bullet heaven or horde survival: auto-attack action where you build a stronger character every run.
+- Do I need an account? No. Open the game and play, in portrait with one hand.
+
 ## Pages
-- [Home](https://glowkeeper-game.github.io/): what the game is, features and FAQ
+- [English](https://glowkeeper-game.github.io/)
+- [Español](https://glowkeeper-game.github.io/es/)
+- [Português (BR)](https://glowkeeper-game.github.io/pt-br/)
+- [Bahasa Indonesia](https://glowkeeper-game.github.io/id/)
+- [Deutsch](https://glowkeeper-game.github.io/de/)
+- [Français](https://glowkeeper-game.github.io/fr/)
+- [Русский](https://glowkeeper-game.github.io/ru/)
+- [Türkçe](https://glowkeeper-game.github.io/tr/)
 - [Privacy policy](https://glowkeeper-game.github.io/privacy.html)
 - [Terms of service](https://glowkeeper-game.github.io/terms.html)

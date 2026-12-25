@@ -1,6 +1,101 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://glowkeeper-game.github.io/</loc><lastmod>2026-12-25</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://glowkeeper-game.github.io/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glowkeeper-game.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://glowkeeper-game.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://glowkeeper-game.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://glowkeeper-game.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://glowkeeper-game.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glowkeeper-game.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glowkeeper-game.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://glowkeeper-game.github.io/tr/"/>
+  </url>
+  <url>
+    <loc>https://glowkeeper-game.github.io/es/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glowkeeper-game.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://glowkeeper-game.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://glowkeeper-game.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://glowkeeper-game.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://glowkeeper-game.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glowkeeper-game.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glowkeeper-game.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://glowkeeper-game.github.io/tr/"/>
+  </url>
+  <url>
+    <loc>https://glowkeeper-game.github.io/pt-br/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glowkeeper-game.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://glowkeeper-game.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://glowkeeper-game.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://glowkeeper-game.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://glowkeeper-game.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glowkeeper-game.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glowkeeper-game.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://glowkeeper-game.github.io/tr/"/>
+  </url>
+  <url>
+    <loc>https://glowkeeper-game.github.io/id/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glowkeeper-game.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://glowkeeper-game.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://glowkeeper-game.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://glowkeeper-game.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://glowkeeper-game.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glowkeeper-game.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glowkeeper-game.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://glowkeeper-game.github.io/tr/"/>
+  </url>
+  <url>
+    <loc>https://glowkeeper-game.github.io/de/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glowkeeper-game.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://glowkeeper-game.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://glowkeeper-game.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://glowkeeper-game.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://glowkeeper-game.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glowkeeper-game.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glowkeeper-game.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://glowkeeper-game.github.io/tr/"/>
+  </url>
+  <url>
+    <loc>https://glowkeeper-game.github.io/fr/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glowkeeper-game.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://glowkeeper-game.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://glowkeeper-game.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://glowkeeper-game.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://glowkeeper-game.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glowkeeper-game.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glowkeeper-game.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://glowkeeper-game.github.io/tr/"/>
+  </url>
+  <url>
+    <loc>https://glowkeeper-game.github.io/ru/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glowkeeper-game.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://glowkeeper-game.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://glowkeeper-game.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://glowkeeper-game.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://glowkeeper-game.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glowkeeper-game.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glowkeeper-game.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://glowkeeper-game.github.io/tr/"/>
+  </url>
+  <url>
+    <loc>https://glowkeeper-game.github.io/tr/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glowkeeper-game.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://glowkeeper-game.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://glowkeeper-game.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://glowkeeper-game.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://glowkeeper-game.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://glowkeeper-game.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glowkeeper-game.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://glowkeeper-game.github.io/tr/"/>
+  </url>
   <url><loc>https://glowkeeper-game.github.io/privacy.html</loc></url>
   <url><loc>https://glowkeeper-game.github.io/terms.html</loc></url>
   <url><loc>https://glowkeeper-game.github.io/llms.txt</loc></url>
